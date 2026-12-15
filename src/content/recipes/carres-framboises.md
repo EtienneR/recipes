@@ -9,7 +9,7 @@ ingredients:
       - 150 g de farine
   - step: Pour le flan aux framboises
     list:
-      - 400 / 450 g de framboises congelées  
+      - 400 / 450 g de framboises congelées
       - 3 œufs
       - 90 g de sucre de canne
       - 30 g de Maïzena
